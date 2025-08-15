@@ -1,4 +1,5 @@
 # Ashra MCP
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/getrupt/ashra-mcp)](https://archestra.ai/mcp-catalog/getrupt__ashra-mcp)
 
 A Model Context Protocol server for Ashra.
 
